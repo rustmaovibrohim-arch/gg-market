@@ -1,0 +1,368 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 1440px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+body {
+    background: #f4f9fc;
+}
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: #eaf4ff;
+    font-size: 14px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #1c6fd5;
+}
+
+.logo span {
+    background: red;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+.top-info span,
+.top-info a {
+    margin-left: 15px;
+    color: #333;
+    text-decoration: none;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    background: #0b5fa5;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.catalog {
+    background: #094b86;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.navbar input {
+    margin-left: auto;
+    padding: 8px;
+    width: 250px;
+}
+
+.banner {
+    display: flex;
+    height: 300px;
+}
+
+.banner-main {
+    flex: 3;
+    background: #064f93;
+    color: white;
+    padding: 50px;
+}
+
+.banner-main h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+
+.banner-main p {
+    margin: 15px 0;
+}
+
+.banner-main button {
+    background: #ffd600;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.banner-side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.side-block {
+    flex: 1;
+    color: white;
+    padding: 30px;
+}
+
+.side-block.dark {
+    background: #0d63aa;
+}
+
+.side-block.light {
+    background: #3bbdb9;
+}
+
+.side-block h2 {
+    font-size: 20px;
+}
+
+.advantages {
+    display: flex;
+    justify-content: space-around;
+    padding: 25px;
+    background: white;
+    font-size: 14px;
+}
+
+.tiles {
+    padding: 30px 20px;
+    background: #f4f9fc;
+}
+
+.tiles h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #1c6fd5;
+    display: inline-block;
+}
+
+.tiles-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 200px 200px;
+    gap: 15px;
+}
+
+.tile {
+    position: relative;
+    background: #ddd;
+    overflow: hidden;
+}
+
+.tile.big {
+    grid-row: span 2;
+}
+
+.tile.middle {
+    grid-row: span 2;
+}
+
+.tile .badge {
+    position: absolute;
+    bottom: 35px;
+    left: 15px;
+    background: #2fb5b1;
+    color: white;
+    padding: 6px 12px;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+.tile small {
+    position: absolute;
+    bottom: 12px;
+    left: 15px;
+    color: white;
+    font-size: 12px;
+}
+
+.tile.big {
+    background: #bfc7c9;
+}
+
+.tile.middle {
+    background: #d7d7d7;
+}
+
+.tile.small {
+    background: #c5c5c5;
+}
+
+.hits {
+    padding: 30px 20px;
+    background: #f4f9fc;
+}
+
+.hits h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #1c6fd5;
+    display: inline-block;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 15px 0 25px;
+}
+
+.filters button {
+    padding: 6px 12px;
+    border: 1px solid #d0dbe5;
+    background: white;
+    cursor: pointer;
+    font-size: 13px;
+    border-radius: 4px;
+}
+
+.filters .active {
+    background: #2fb5b1;
+    color: white;
+    border: none;
+}
+
+.hits-list {
+    display: flex;
+    gap: 15px;
+}
+
+.hit-card {
+    background: white;
+    padding: 12px;
+    width: 220px;
+    position: relative;
+    border-radius: 4px;
+}
+
+.hit-card .img {
+    height: 140px;
+    background: #eee;
+    margin-bottom: 10px;
+}
+
+.label {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 11px;
+    padding: 3px 6px;
+    font-weight: bold;
+}
+
+.label.hit {
+    background: #ffd600;
+}
+
+.label.sale {
+    left: 55px;
+    background: #ff0055;
+    color: white;
+}
+
+.quick {
+    position: absolute;
+    top: 70px;
+    left: 20px;
+    right: 20px;
+    padding: 8px;
+    background: #78aee6;
+    color: white;
+    border: none;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.stars {
+    color: gold;
+    font-size: 13px;
+}
+
+.stars span {
+    color: #777;
+}
+
+.title {
+    font-size: 13px;
+    margin: 6px 0;
+}
+
+.title.blue {
+    color: #1c6fd5;
+}
+
+.country {
+    font-size: 12px;
+    color: #777;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.price .old {
+    display: block;
+    font-size: 12px;
+    color: red;
+    text-decoration: line-through;
+}
+
+.cart {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #1c6fd5;
+    background: white;
+    color: #1c6fd5;
+    cursor: pointer;
+}
+
+.cart.active {
+    background: #1c6fd5;
+    color: white;
+}
+
+/* BRANDS */
+.brands {
+    padding: 30px 20px;
+    background: #f4f9fc;
+}
+
+.brands h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #1c6fd5;
+    display: inline-block;
+}
+
+.brands-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+}
+
+.brand {
+    background: white;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #333;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.brand:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+}
